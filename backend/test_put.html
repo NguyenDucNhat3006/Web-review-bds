@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test API PUT</title>
+    <style>
+        body { font-family: Arial; padding: 20px; max-width: 800px; margin: auto; }
+        textarea { width: 100%; height: 150px; }
+        button { padding: 10px 20px; font-size: 16px; }
+        #result { background: #f0f0f0; padding: 10px; margin-top: 20px; white-space: pre-wrap; }
+    </style>
+</head>
+<body>
+    <h1>Test API PUT Request</h1>
+    <textarea id="jsonData">{
+  "id": 1,
+  "title": "Căn hộ đã chỉnh sửa",
+  "location": "Hà Nội",
+  "price": "5 tỷ",
+  "type": "sale",
+  "statusText": "Đang mở bán",
+  "area": "120",
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "tagline": "Căn hộ mới",
+  "image": "https://via.placeholder.com/400",
+  "description": "Mô tả chi tiết",
+  "amenities": "Pool, Gym",
+  "handover": "Q2 2024",
+  "legal": "Sổ đỏ"
+}</textarea>
+    
+    <br><br>
+    <button onclick="testPUT()">Test PUT /api/projects/1</button>
+    
+    <div id="result">Kết quả sẽ hiển thị ở đây...</div>
+
+    <script>
+        function testPUT() {
+            const jsonData = JSON.parse(document.getElementById('jsonData').value);
+            const resultDiv = document.getElementById('result');
+            
+            resultDiv.textContent = 'Đang gửi...';
+            
+            fetch('http://localhost:8080/api/projects/1', {
+                method: 'PUT',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(jsonData)
+            })
+            .then(res => {
+                resultDiv.textContent = `Status: ${res.status}\n\n`;
+                return res.json();
+            })
+            .then(data => {
+                resultDiv.textContent += JSON.stringify(data, null, 2);
+            })
+            .catch(err => {
+                resultDiv.textContent = 'Lỗi: ' + err.message;
+            });
+        }
+    </script>
+</body>
+</html>
