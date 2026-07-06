@@ -102,7 +102,7 @@ export default function LandingPage() {
     return (
         <div className="min-h-screen bg-neutral-50 dark:bg-neutral-950 text-neutral-900 dark:text-neutral-100 font-sans transition-colors duration-300">
             <Helmet>
-                <title>HeliHomes - Tư Vấn Căn Hộ Chung Cư Cao Cấp & Cho Thuê Giá Tốt</title>
+                <title>NguyenThamHomes - Tư Vấn Căn Hộ Chung Cư Cao Cấp & Cho Thuê Giá Tốt</title>
                 <meta name="description" content="Hệ thống phân phối, chuyển nhượng và cho thuê căn hộ chung cư cao cấp hàng đầu. Hỗ trợ xem nhà mẫu 24/7, pháp lý chuẩn chỉnh." />
             </Helmet>
 
@@ -111,7 +111,7 @@ export default function LandingPage() {
                 <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex justify-between items-center">
                     <div className="flex items-center gap-2 font-bold text-xl tracking-tight text-blue-600 dark:text-blue-400">
                         <Building2 className="w-6 h-6 text-amber-500" />
-                        HELI<span className="text-neutral-900 dark:text-white">HOMES</span>
+                        NGUYENTHAM<span className="text-neutral-900 dark:text-white">HOMES</span>
                     </div>
 
                     <nav className="hidden md:flex items-center gap-8 text-sm font-medium">
@@ -153,7 +153,7 @@ export default function LandingPage() {
                             <span className="bg-gradient-to-r from-blue-600 to-amber-500 bg-clip-text text-transparent">Lý Tưởng & Thịnh Vượng</span>
                         </h1>
                         <p className="text-sm sm:text-base text-neutral-600 dark:text-neutral-400 max-w-xl mx-auto lg:mx-0 leading-relaxed">
-                            Chào mừng quý khách đến với dịch vụ tư vấn bất động sản chuyên nghiệp của HeliHomes. Chúng tôi hỗ trợ tìm kiếm, mua bán chuyển nhượng và cho thuê căn hộ chung cư cao cấp tại các vị trí đắc địa với giỏ hàng độc quyền, pháp lý minh bạch và ưu đãi chiết khấu tốt nhất thị trường.
+                            Chào mừng quý khách đến với dịch vụ tư vấn bất động sản chuyên nghiệp của NguyenThamHomes. Chúng tôi hỗ trợ tìm kiếm, mua bán chuyển nhượng và cho thuê căn hộ chung cư cao cấp tại các vị trí đắc địa với giỏ hàng độc quyền, pháp lý minh bạch và ưu đãi chiết khấu tốt nhất thị trường.
                         </p>
 
                         {/* Khối cam kết nhanh */}
@@ -188,7 +188,7 @@ export default function LandingPage() {
                         <div className="absolute inset-0 bg-gradient-to-tr from-blue-500/20 to-amber-500/20 blur-3xl -z-10 rounded-full scale-95" />
                         <div className="border border-neutral-200 dark:border-neutral-800 p-2.5 rounded-3xl bg-white dark:bg-neutral-900 shadow-2xl">
                             <img
-                                src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1000&q=80"
+                                src="https://cdn.phototourl.com/free/2026-07-06-df01e6fb-d660-47e6-b8f7-36946f190ba3.jpg"
                                 alt="Căn hộ chung cư cao cấp hiện đại"
                                 className="w-full h-[320px] sm:h-[380px] object-cover rounded-2xl"
                             />
@@ -535,7 +535,7 @@ export default function LandingPage() {
                         </button>
 
                         <a
-                            href="https://www.facebook.com/ducnhat.306"
+                            href="https://www.facebook.com/xam.bepco"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="w-full py-3 px-4 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-bold text-sm rounded-xl transition-all shadow-md flex items-center justify-center gap-2"
@@ -550,16 +550,16 @@ export default function LandingPage() {
             <footer className="max-w-6xl mx-auto px-4 sm:px-6 py-8 text-[11px] text-neutral-400 dark:text-neutral-500 font-normal border-t border-neutral-200 dark:border-neutral-900 space-y-4">
                 <div className="flex flex-col sm:flex-row justify-between items-center gap-4 text-center sm:text-left">
                     <div>
-                        <div className="font-bold text-neutral-700 dark:text-neutral-300">Hệ thống phân phối Bất Động Sản HeliHomes</div>
-                        <p className="mt-1 text-neutral-500">VP Đại Diện: Khu Công Nghệ Cao, Quận 9, TP. Thủ Đức, TP. Hồ Chí Minh.</p>
+                        <div className="font-bold text-neutral-700 dark:text-neutral-300">Hệ thống phân phối Bất Động Sản NguyenThamHomes</div>
+                        <p className="mt-1 text-neutral-500">VP Đại Diện: 100 đường N3A , khu đô thị The Global , Đỗ Xuân Hợp, Bình Trưng , TP. Hồ Chí Minh.</p>
                     </div>
                     <div className="flex gap-4 font-medium text-neutral-500">
-                        <span>Hotline: 0987 019 206</span>
-                        <span>Email: 24521252@gm.uit.edu.vn</span>
+                        <span>Hotline: 0968 948 664</span>
+                        <span>Email: nguyenthihongtham1196@gmail.com</span>
                     </div>
                 </div>
                 <div className="pt-4 border-t border-neutral-200 dark:border-neutral-800 text-center text-[10px] text-neutral-500">
-                    Bản quyền © 2026 HELIHOMES. Toàn bộ thông tin, hình ảnh dự án được cập nhật chính xác trực tiếp từ chủ đầu tư.
+                    Bản quyền © 2026 NGUYENTHAMHOMES. Toàn bộ thông tin, hình ảnh dự án được cập nhật chính xác trực tiếp từ chủ đầu tư.
                 </div>
             </footer>
         </div>
